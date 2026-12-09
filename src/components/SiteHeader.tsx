@@ -7,6 +7,7 @@ import { site } from '@/data/site';
 export const NAV = [
   { href: '/', label: 'Interactive Map' },
   { href: '/tri-people', label: 'The Tri-People' },
+  { href: '/maps', label: 'Maps & Data' },
   { href: '/peace-initiatives', label: 'Peace Initiatives' },
   { href: '/about', label: 'About & AI Disclosure' },
 ] as const;
