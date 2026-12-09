@@ -37,6 +37,10 @@ export const lanao: Region = {
       cite: ['majul', 'gowing'],
     },
     {
+      text: 'Bukidnon oral history tells of the sea-voyaging brothers Balaoy and Belen, from whom the Bukidnon and Maranao are said to descend; Belen went through what is now Lanao del Sur toward the Upper Pulangi Valley, and Lake Lanao is visible from both brothers’ sites. The Lumad volume treats this as a kin-based tale linking Lumad and Moro.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'Islam reached the Lanao plateau mainly through ties with Maguindanao and the Iranun coast from the 16th and 17th centuries, layered over older Meranaw custom. Spanish expeditions reached the lake in 1639 and again in the 1890s, but Spain never established lasting control over the Meranaw.',
       cite: ['majul'],
     },

@@ -42,6 +42,10 @@ export const zamboanga: Region = {
       cite: ['rodil', 'ncip'],
     },
     {
+      text: 'The Lumad volume places Subanen language groups (Tuboy, Guinsalugan, Lapuyan, Sindangan and Siocon) as a branch of the Greater Central Philippines family, related to the Kolibugan, who share Subanen roots but adopted Islamic practices. Spanish mission stations and forts rose at Dapitan and Zamboanga, and the Subanen supplied marine and forest goods to the Sulu trading post at Jolo through Sama contacts. Subanen sacred sites such as Mount Canatuan have faced large-scale mining.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'In 1635, Spain built the stone fort Real Fuerza de Nuestra Señora del Pilar de Zaragoza as a base against the Moro sultanates. Abandoned in 1662 and rebuilt in 1719, Fort Pilar became the symbol of Zamboanga and, through its Marian shrine, a pilgrimage site.',
       cite: ['nm-fortpilar'],
     },

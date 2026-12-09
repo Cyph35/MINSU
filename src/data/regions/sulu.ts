@@ -37,6 +37,10 @@ export const sulu: Region = {
       cite: ['majul'],
     },
     {
+      text: 'The Sulu trading post at Jolo (c. 1450) was supplied with marine and forest products by the Subanen of Zamboanga and the Bagobo of Davao through Sama contacts, according to the Lumad volume. It shows Sulu’s trade reaching the mainland uplands.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'In the late 18th and 19th centuries, the “Sulu Zone” thrived on trade in sea products such as sea cucumber, pearls and birds’ nests with China and the West. It also relied on raiding and captive labor — a complex economy reconstructed by historian James Warren.',
       cite: ['warren'],
     },
