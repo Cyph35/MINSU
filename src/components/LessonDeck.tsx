@@ -14,7 +14,18 @@ function Body({ s }: { s: Slide }) {
         <ul className="mt-3 list-disc space-y-2 pl-6 text-lg">{s.goals.map((g) => <li key={g}>{g}</li>)}</ul>
       </>);
     case 'points':
-      return <ul className="mt-6 list-disc space-y-4 pl-6 text-lg leading-relaxed sm:text-xl">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>;
+      return (
+        <div className={s.image ? 'mt-6 grid gap-6 md:grid-cols-[1fr_20rem]' : 'mt-6'}>
+          <ul className="list-disc space-y-4 pl-6 text-lg leading-relaxed sm:text-xl">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
+          {s.image && (
+            <figure className="self-start">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={s.image.src} alt={s.image.alt} className="max-h-[60vh] w-full object-contain" />
+              <figcaption className="mt-2 text-xs text-muted">{s.image.credit}</figcaption>
+            </figure>
+          )}
+        </div>
+      );
     case 'timeline':
       return (<dl className="mt-6 space-y-3">{s.rows.map((r) => (
         <div key={r.when} className="grid grid-cols-[4.5rem_1fr] gap-4 border-t border-line pt-3 sm:grid-cols-[6rem_1fr]">

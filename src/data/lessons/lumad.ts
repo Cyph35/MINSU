@@ -7,7 +7,7 @@ export const LUMAD_LESSON = {
   slides: [
     { kind: 'title', title: 'The Lumad of Mindanao', subtitle: 'Who they are, their history before and under colonial rule, and the fight over ancestral land',
       goals: ['Explain what “Lumad” means and when the term began to be used', 'Describe Lumad ties with Moro and Visayan neighbors before and during Spanish rule', 'Trace the land laws and agencies that affected Lumad communities in the 20th century', 'Explain why the Tasaday case is still debated'] },
-    { kind: 'points', title: 'What does “Lumad” mean?', cite: ['nmp-lumad'], points: [
+    { kind: 'points', title: 'What does “Lumad” mean?', cite: ['nmp-lumad'], image: { src: '/media/historic/manobo-woman.jpg', alt: 'A Manobo woman in woven clothing and beads, photographed in the early 20th century', credit: 'Manobo woman, adapted from Cole (1913, Plate LXVIII). Courtesy of the Field Museum (CSA30966). Photograph of public-domain age.' }, points: [
       '“Lumad” is a Visayan word meaning “born from the earth.” It refers to the indigenous, non-Moro, non-Muslim groups of Mindanao. The plural is Lumadnon.',
       'The collective term was chosen at a political assembly of indigenous organizations in Cotabato on June 26, 1986. Fifteen ethnolinguistic groups took part.',
       'It was first used in law in Republic Act 6734, the ARMM Organic Act of 1989.',
@@ -19,7 +19,7 @@ export const LUMAD_LESSON = {
       'The Maguindanao, Maranao and Iranun languages of the Moro groups are also in the Greater Central Philippines group, so Lumad and Moro languages share features.',
       'Most Lumad groups speak Visayan (Binisaya) as a second language. During the American period, Bisayan speakers were 45% of Mindanao’s population.',
       'Traditionally most Lumad are kaingin (swidden) farmers who also hunt, fish, gather and trade forest products.'] },
-    { kind: 'points', title: 'Ties with neighbors before the Spanish', cite: ['nmp-lumad'], points: [
+    { kind: 'points', title: 'Ties with neighbors before the Spanish', cite: ['nmp-lumad'], image: { src: '/media/historic/bagobo-men.jpg', alt: 'Three Bagobo men with spears and a shield, Davao, 1901', credit: '“Three Bagobo men,” Davao, 1901. Philippine Photographs Digital Archive (PHLA381), University of Michigan Library. Photograph of public-domain age.' }, points: [
       'Lumad communities supplied forest goods (gold, beeswax, rattan, abaca, civet) to maritime trade. The Higaunon and other Manobo took part in the Butuan trade with China and Champa, dated not earlier than the 10th century.',
       'The Teduray traded forest products to the Maguindanao for textiles, metals and salt. The Maguindanao exchanged them at the Cotabato trading post (c. 1515). The Sulu trading post at Jolo (c. 1450) was supplied by the Subanen and Bagobo through Sama contacts.',
       'Shared folk histories link the groups: the brothers Tabunaoway and Mamalu, from whom the Maguindanao and Teduray are said to descend, and Balaoy and Belen for the Bukidnon and Maranao.',
@@ -36,7 +36,7 @@ export const LUMAD_LESSON = {
       { when: '1968–75', what: 'PANAMIN begins as a private foundation (1968) and becomes a government agency in 1975. By 1977 about 2.6 million indigenous people nationwide were placed in 400 reservation settlements.' },
       { when: '1987', what: 'PANAMIN is replaced. The 1987 Constitution commits the State to protect indigenous peoples’ rights to ancestral lands.' },
       { when: '1997', what: 'Indigenous Peoples’ Rights Act (R.A. 8371) creates the National Commission on Indigenous Peoples (NCIP).' }] },
-    { kind: 'points', title: 'What the loss of land meant', cite: ['nmp-lumad', 'silva'], points: [
+    { kind: 'points', title: 'What the loss of land meant', cite: ['nmp-lumad', 'silva'], image: { src: '/media/historic/hemp-bukidnon.jpg', alt: 'Pack animals loaded with hemp on a road in Bukidnon, 1912', credit: '“Animals heavily loaded with hemp, Bukidnon,” 1912. Univ. of Wisconsin-Madison, SEAiT.Philippines ph00242. Photograph of public-domain age.' }, points: [
       'For the Lumad, land is tied to ethnicity, burial places and oral history. After earlier Moro raids, raiders left and Lumad communities returned. Settlement and plantations took the land for good.',
       'Among the Bagobo, losing land also meant losing the means to appease the spirits. Japanese-run hemp farms in Davao paid the Bagobo about 10 to 20 percent of the yield as rent.',
       'The NMP volume says logging and plantations begun under the Americans were expanded by Filipino elites and business concessionaires, causing deforestation and the dislocation of Lumad.',

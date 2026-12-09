@@ -18,6 +18,13 @@ const LINKS: Record<string, { audio: string; video: string }> = {
 
 const enc = encodeURIComponent;
 
+const LICENSE = 'Photograph from 1901–1913 (public-domain age); reproduced from the NMP Lumad Mindanao volume';
+/** Old photographs shown in a region's gallery. */
+const HISTORIC: Record<string, MediaItem[]> = {
+  davao: [{ kind: 'image', src: '/media/historic/bagobo-men.jpg', alt: 'Three Bagobo men with spears and a shield, Davao, 1901', caption: '“Three Bagobo men,” Davao, 1901', credit: 'Philippine Photographs Digital Archive (PHLA381), University of Michigan Library', license: LICENSE }],
+  'northern-mindanao': [{ kind: 'image', src: '/media/historic/hemp-bukidnon.jpg', alt: 'Pack animals loaded with hemp on a road in Bukidnon, 1912', caption: '“Animals heavily loaded with hemp, Bukidnon,” 1912', credit: 'Southeast Asian Studies Philippines Image Collection, University of Wisconsin-Madison (SEAiT.Philippines ph00242)', license: LICENSE }],
+};
+
 /** Builds the region gallery from Wikimedia images (captions written per index) plus a "listen" and a "watch" link card. */
 export function gallery(slug: string, captions: string[], audio: string, video: string): MediaItem[] {
   const imgs: MediaItem[] = (commons[slug] ?? []).map((m, i) => ({
@@ -32,6 +39,7 @@ export function gallery(slug: string, captions: string[], audio: string, video: 
   const q = LINKS[slug] ?? { audio: slug, video: slug };
   return [
     ...imgs,
+    ...(HISTORIC[slug] ?? []),
     {
       kind: 'audio', alt: audio, caption: audio,
       credit: 'Opens openly licensed recordings on Wikimedia Commons', license: 'external link',

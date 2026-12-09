@@ -46,6 +46,10 @@ export const maguindanaoCotabato: Region = {
       cite: ['majul'],
     },
     {
+      text: 'Highland and lowland communities traded for centuries. The Teduray gathered beeswax, rattan and tree sap and received textiles, metals, pottery and salt; the Maguindanao exchanged forest goods at the Cotabato trading post (c. 1515) for porcelain, silk and other prestige goods. Teduray brass betel boxes came from the Maguindanao, and Manobo groups traded along the Pulangi River into the 19th century, acquiring blades, gongs and Chinese plates now kept as heirlooms.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'From 1939, the Commonwealth’s National Land Settlement Administration and later post-war programs opened the Cotabato frontier to tens of thousands of settlers from Luzon and the Visayas. For settlers this meant land and a fresh start; for Maguindanaon and Lumad communities, the same process meant losing ancestral land. These competing claims fed the conflicts of later decades.',
       cite: ['abinales', 'rodil'],
     },

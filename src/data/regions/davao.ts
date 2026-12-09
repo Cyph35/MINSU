@@ -46,6 +46,14 @@ export const davao: Region = {
       cite: ['abinales'],
     },
     {
+      text: 'The Lumad volume describes one arrangement: non-American foreigners could not buy or rent land, but some Japanese farmers acquired Bagobo lands for hemp through associations with the Bagobo, who received about 10 to 20 percent of the yield as rent. The author links the loss of land to deforestation and to the Bagobo losing their means of appeasing the spirits after disasters.',
+      cite: ['nmp-lumad'],
+    },
+    {
+      text: 'In the Spanish period, Recollect missionaries dealt with Lumad communities such as the Karaga of Davao Oriental, and the Karaga, probably Mandaya, are recorded assisting Maguindanao raids as far as the Visayas. Before colonial rule, Davao’s Bagobo were also among the suppliers of marine and forest goods to the Sulu trading post at Jolo, through Sama contacts.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'After World War II, migrants from the Visayas and Luzon made Cebuano the majority language. Logging, mining and plantations expanded into ancestral lands, and the uplands became a theater of insurgency and counter-insurgency that weighed heavily on Lumad communities.',
       cite: ['abinales', 'rodil'],
     },

@@ -41,12 +41,20 @@ export const caraga: Region = {
       cite: ['scott'],
     },
     {
+      text: 'Inland peoples were part of that trade. Through the Agusan River the Higaunon and other Manobo supplied gold, beeswax, cinnamon, civet and rattan to Butuan’s commerce with China and Champa. Butuan’s Suatan burial sites held hollowed-log coffins with 15th-century trade ceramics, showing sites that were first settlements and later burial grounds.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'Excavations in Butuan since the 1970s uncovered balangay — large plank-built boats, the oldest dated to the 4th century CE. They are declared National Cultural Treasures and show the seafaring skill of early Filipinos.',
       cite: ['nm-heritage'],
     },
     {
       text: 'The name Caraga is often traced to the Kalagan, a people of the eastern coast. Spanish missions and forts were established along the Surigao and Agusan coasts from the 17th century, while the upland Manobo and Mamanwa largely kept their autonomy.',
       cite: ['rodil-qa', 'caballero'],
+    },
+    {
+      text: 'The Jesuits founded a mission in Butuan in 1596. Recent archival studies add that Recollect missionaries kept direct relations with northeastern Mindanao Lumad communities, including settlements in what is now Agusan del Sur, for about three centuries. Some datus accepted baptism, some cooperated without converting, and some communities withdrew inland. Historian Paredes suggests conversion could also be a tactic against Moro raids and tribute.',
+      cite: ['nmp-lumad'],
     },
     {
       text: 'In the 20th century, logging, plantations and later large-scale nickel mining drew migrants to the region and pressed on Lumad ancestral lands. Caraga was established as Region XIII in 1995.',

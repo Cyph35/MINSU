@@ -2,7 +2,7 @@
 // slides that carry an argument say so on the slide.
 export type Slide =
   | { kind: 'title'; title: string; subtitle: string; goals: string[] }
-  | { kind: 'points'; title: string; points: string[]; cite: string[] }
+  | { kind: 'points'; title: string; points: string[]; cite: string[]; image?: { src: string; alt: string; credit: string } }
   | { kind: 'timeline'; title: string; rows: { when: string; what: string }[]; cite: string[] }
   | { kind: 'map'; title: string; caption: string; cite: string[] }
   | { kind: 'chart'; title: string; caption: string; cite: string[] }

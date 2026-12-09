@@ -8,10 +8,10 @@ export const NAV = [
   { href: '/', label: 'Interactive Map' },
   { href: '/tri-people', label: 'The Tri-People' },
   { href: '/maps', label: 'Maps & Data' },
-  { href: '/lessons/land-and-resettlement', label: 'Lesson: Land' },
-  { href: '/lessons/lumad', label: 'Lesson: Lumad' },
+  { href: '/lessons/land-and-resettlement', label: 'Land Lesson' },
+  { href: '/lessons/lumad', label: 'Lumad Lesson' },
   { href: '/peace-initiatives', label: 'Peace Initiatives' },
-  { href: '/about', label: 'About & AI Disclosure' },
+  { href: '/about', label: 'About & AI' },
 ] as const;
 
 export function SiteHeader() {
@@ -27,14 +27,14 @@ export function SiteHeader() {
           </span>
           <span className="block truncate text-[13px] text-muted sm:text-xs">{site.subtitle}</span>
         </Link>
-        <nav aria-label="Primary" className="hidden lg:block">
+        <nav aria-label="Primary" className="hidden xl:block">
           <ul className="flex items-center gap-1">
             {NAV.map((n) => (
               <li key={n.href}>
                 <Link
                   href={n.href}
                   aria-current={isActive(n.href) ? 'page' : undefined}
-                  className="px-3 py-2 text-sm text-muted transition hover:bg-white/5 hover:text-text aria-[current=page]:text-gold aria-[current=page]:underline underline-offset-8 decoration-1"
+                  className="whitespace-nowrap px-2.5 py-2 text-sm text-muted transition hover:bg-white/5 hover:text-text aria-[current=page]:text-gold aria-[current=page]:underline underline-offset-8 decoration-1"
                 >
                   {n.label}
                 </Link>
@@ -44,7 +44,7 @@ export function SiteHeader() {
         </nav>
         <button
           type="button"
-          className="rounded-lg border border-line p-2 text-text lg:hidden"
+          className="rounded-lg border border-line p-2 text-text xl:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? 'Close menu' : 'Open menu'}
@@ -56,7 +56,7 @@ export function SiteHeader() {
         </button>
       </div>
       {open && (
-        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-line px-4 pb-4 lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-line px-4 pb-4 xl:hidden">
           <ul className="flex flex-col gap-1 pt-2">
             {NAV.map((n) => (
               <li key={n.href}>

@@ -49,6 +49,14 @@ export const soccsksargen: Region = {
       text: 'Rapid settlement, plantations and later mining claims shrank Lumad lands, while General Santos grew into the center of the country’s tuna industry.',
       cite: ['rodil', 'abinales'],
     },
+    {
+      text: 'Archaeology shows long Lumad-area settlement here: limestone burial urns on the Kulaman Plateau (then Cotabato) date to about 1,450 years ago, and burial jars from Pinol, Maitum, Sarangani to about 2,020 years ago. The finds cannot say which people made them, but the sites are known settlements of the Manobo, Teduray, T’boli and B’laan today.',
+      cite: ['nmp-lumad'],
+    },
+    {
+      text: 'In 1972 Proclamation 995 set aside 19,247 hectares of South Cotabato rainforest, home of the Manobo Blit and the “Tasaday,” under PANAMIN. PANAMIN also created the T’boli municipality and a T’boli Reservation. Whether the Tasaday were an isolated Stone Age group is still disputed; most researchers on both sides now regard them as a genuine ethnolinguistic group but not Stone Age.',
+      cite: ['nmp-lumad'],
+    },
   ],
   heritage: [
     {

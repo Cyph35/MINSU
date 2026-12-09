@@ -7,6 +7,8 @@ import { RegionPreviewCard } from './RegionPreviewCard';
 import { LayerCard } from './LayerCard';
 import { PROVINCE_META } from './layers';
 import { ADMIN_COLORS, ADMIN_REGIONS, MAP_MODES, type MapMode } from '@/data/mapLayers';
+import { LUMAD_GROUPS } from '@/data/lumadMaps';
+import { CiteLinks } from '@/components/CiteLinks';
 import { regions, getRegion } from '@/data/regions';
 import { clampCardPosition, type Point } from '@/lib/position';
 
@@ -32,9 +34,10 @@ export function MapHero() {
   const [listHover, setListHover] = useState<string | null>(null);
   const [mode, setModeState] = useState<MapMode>('story');
   const [pinned, setPinned] = useState(false);
+  const [group, setGroup] = useState('teduray');
   useEffect(() => {
     const v = new URLSearchParams(window.location.search).get('view');
-    if (v === 'province' || v === 'admin' || v === 'story') setModeState(v);
+    if (v === 'province' || v === 'admin' || v === 'story' || v === 'lumad') setModeState(v);
   }, []);
   const setMode = (m: MapMode) => {
     setModeState(m); setActive(null); setPinned(false);
@@ -114,9 +117,19 @@ export function MapHero() {
                 </button>
               ))}
             </div>
-            <MindanaoMap mode={mode} activeId={active ?? listHover} onHover={onHover} onLeave={scheduleHide} onSelect={onSelect} />
+            {mode === 'lumad' ? (
+              <div className="px-1 pt-12 sm:pt-14">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/media/rodil/${group}.jpg`} alt={`Map of where the ${LUMAD_GROUPS.find((g) => g.id === group)?.label} were counted in the 2000 census`} className="mx-auto w-full max-w-3xl bg-white" />
+                <p className="mt-3 text-sm italic text-muted">
+                  Map: Rodil, from 2000 census data (partial mapping; smallest cells are barangays). The source file gives no colour legend, so read shaded areas as where the group was counted and treat the map as approximate. <CiteLinks ids={['rodil-census']} />
+                </p>
+              </div>
+            ) : (
+              <MindanaoMap mode={mode} activeId={active ?? listHover} onHover={onHover} onLeave={scheduleHide} onSelect={onSelect} />
+            )}
             <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 px-2 pb-1 text-sm italic text-muted" aria-label="Map legend">
-              {mode === 'story' ? (
+              {mode === 'lumad' ? null : mode === 'story' ? (
                 <li>Eleven story regions — hover or tap one to preview, click to read its story.</li>
               ) : (
                 ADMIN_REGIONS.map((a) => (
@@ -130,8 +143,20 @@ export function MapHero() {
           </div>
         </div>
         <aside aria-label="Regions list" className="lg:pt-28">
-          <p className="text-sm uppercase tracking-[0.2em] text-gold">{mode === 'story' ? 'Index of Regions' : mode === 'province' ? 'Index of Provinces' : 'Administrative Regions'}</p>
+          <p className="text-sm uppercase tracking-[0.2em] text-gold">{mode === 'lumad' ? 'Lumad Groups' : mode === 'story' ? 'Index of Regions' : mode === 'province' ? 'Index of Provinces' : 'Administrative Regions'}</p>
           <div className="weave-rule mt-2" aria-hidden />
+          {mode === 'lumad' ? (
+            <ul className="mt-2 grid grid-cols-2 gap-x-4">
+              {LUMAD_GROUPS.map((g) => (
+                <li key={g.id}>
+                  <button type="button" aria-pressed={group === g.id} onClick={() => setGroup(g.id)}
+                    className="w-full border-b border-dotted border-line px-1 py-1.5 text-left text-[16px] transition hover:text-gold aria-pressed:text-gold">
+                    {g.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : (
           <ul className={`mt-2 grid grid-cols-2 gap-x-4 ${mode === "province" ? "lg:max-h-[560px] lg:grid-cols-2 lg:overflow-y-auto lg:text-sm" : "lg:grid-cols-1"}`}>
             {(mode === 'story'
               ? regions.map((r) => ({ id: r.slug, label: r.shortName, href: `/regions/${r.slug}` }))
@@ -156,6 +181,7 @@ export function MapHero() {
               </li>
             ))}
           </ul>
+          )}
         </aside>
       </div>
 
@@ -171,7 +197,7 @@ export function MapHero() {
           />
         </div>
       )}
-      {active && mode !== 'story' && (
+      {active && mode !== 'story' && mode !== 'lumad' && (
         <div ref={cardRef}>
           <LayerCard
             kind={mode}

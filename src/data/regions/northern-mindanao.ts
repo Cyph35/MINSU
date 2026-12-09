@@ -37,6 +37,14 @@ export const northernMindanao: Region = {
       cite: ['rodil', 'ncip'],
     },
     {
+      text: 'A Bukidnon–Maranao kinship story tells of two sea-voyaging brothers, Balaoy and Belen, who landed in search of drinking water and went separate ways: Belen through what is now Lanao del Sur to the Upper Pulangi Valley, Balaoy up a river toward Bukidnon. The Bukidnon and Maranao are said to descend from them, and Lake Lanao is visible from both sites.',
+      cite: ['nmp-lumad'],
+    },
+    {
+      text: 'The Ulahingan, the sacred epic of the Manobo and Talaandig, follows the hero Agyu and his people toward immortality. Some versions place the first Manobo settlement in the Camiguin–Cagayan–Bukidnon area, and places tied to the epic are still held sacred, such as a site said to hold Agyu’s house post inside Camp Evangelista in Patag, Cagayan de Oro.',
+      cite: ['nmp-lumad'],
+    },
+    {
       text: 'Spanish Recollect missionaries arrived on the Cagayan coast in the 1620s, and the river settlement grew into today’s Cagayan de Oro. The upland peoples largely kept their autonomy until the American period.',
       cite: ['rodil'],
     },

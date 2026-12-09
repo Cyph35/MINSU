@@ -1,6 +1,6 @@
 import type { CitationId } from './types';
 
-export type MapMode = 'story' | 'province' | 'admin';
+export type MapMode = 'story' | 'province' | 'admin' | 'lumad';
 
 export interface AdminRegion {
   id: string;
@@ -64,6 +64,7 @@ export const MAP_MODES: { id: MapMode; label: string }[] = [
   { id: 'story', label: 'Story Regions' },
   { id: 'province', label: 'Provinces' },
   { id: 'admin', label: 'Admin Regions' },
+  { id: 'lumad', label: 'Lumad Groups' },
 ];
 
 /** Antique-ink colours per administrative region (used in Admin and Province views). */
