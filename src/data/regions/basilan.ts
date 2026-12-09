@@ -42,6 +42,10 @@ export const basilan: Region = {
       cite: ['warren', 'majul'],
     },
     {
+      text: 'Rodil, drawing on the Jesuit Murillo Velarde (1749), says Basilan (then “Taguima”) was inhabited by Moros and non-Christians who often obeyed the Sultan of Jolo, with Sama in the main coastal settlements, Yakan in the uplands, and three datus (Ondol, Boto and Quindinga) as masters of the island. In 1894 a party of about 70 from Sulu reportedly came to collect tribute, and the Yakan leader Pedro Cuevas and the Spanish governor persuaded its leader to hold back. Rodil judges that by 1898 it is doubtful to call Basilan effectively Sulu territory, as its leadership had allied with the Spaniards.',
+      cite: ['rodil-kasaysayan'],
+    },
+    {
       text: 'Under American rule, rubber and coconut plantations transformed the island and drew Christian settlers, especially to Isabela and Lamitan. With them came land-titling systems that often clashed with Yakan customary tenure.',
       cite: ['gowing', 'rodil'],
     },

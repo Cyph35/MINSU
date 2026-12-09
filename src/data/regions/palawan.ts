@@ -37,6 +37,10 @@ export const palawan: Region = {
       cite: ['unesco-tabon', 'nm-manunggul'],
     },
     {
+      text: 'Rodil’s 1596–1898 survey repeats the report that Muslims from Brunei were already in Palawan when Pigafetta’s party passed, and by 1888 Moro communities lay along the south, the east and west coasts, and on Bugsuk and Balabac, said to be under the Sulu sultan, with Molbog, Jama Mapun and Palawani Muslims. Palawan’s status was unusual: in 1703 the Sultan of Maguindanao told the Spanish governor that half of Palawan had once been given by Brunei to his elder brother and offered it to Spain, and in 1705 the Sultan of Sulu offered half of Palawan and Balabac. Rodil notes the reasons are not clear.',
+      cite: ['rodil-kasaysayan'],
+    },
+    {
       text: 'Southern Palawan came under the influence of Brunei and then the Sulu Sultanate, and Muslim Molbog, Palawani and Tausug communities live around Balabac, Bataraza and Brooke’s Point. The Cuyonon of the Cuyo Islands spread through northern Palawan during the Spanish period.',
       cite: ['majul', 'warren'],
     },

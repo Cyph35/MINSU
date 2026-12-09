@@ -37,6 +37,10 @@ export const tawiTawi: Region = {
       cite: ['majul'],
     },
     {
+      text: 'In Sulu tradition Tawi-Tawi was one of the six island clusters of the sultanate. Rodil’s survey of 1596–1898 settlement records the Jama Mapun on Cagayan de Sulu, ruled by a rajah under the Sultanate of Sulu, while Tausug, Sama and Badjao lived across the wider archipelago.',
+      cite: ['rodil-kasaysayan'],
+    },
+    {
       text: 'The Sama are the original seafaring peoples of the archipelago. Sama Dilaut (Bajau) families historically lived on houseboats (lepa) and in stilt villages, moving with the fishing seasons across today’s borders with Malaysia and Indonesia.',
       cite: ['warren'],
     },
