@@ -42,7 +42,7 @@ export const northernMindanao: Region = {
     },
     {
       text: 'In 1926, the Philippine Packing Corporation (later Del Monte Philippines) began leasing vast Bukidnon grasslands for pineapple. Post-war homestead migration then made settlers the majority, sharply shrinking Lumad ancestral lands.',
-      cite: ['rodil'],
+      cite: ['rodil', 'silva'],
     },
     {
       text: 'Lanao del Norte and Iligan grew as industrial centers powered by hydroelectric plants on the Agus River at Maria Cristina Falls. Settlement there also brought Moro–settler tensions, especially in the 1970s.',

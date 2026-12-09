@@ -47,6 +47,7 @@ export const sources: Source[] = [
   { id: 'napocor', author: 'National Power Corporation', title: 'Agus and Pulangi Hydroelectric Power Plant Complexes', year: 2024, publisher: 'NPC', url: 'https://www.napocor.gov.ph/' },
   { id: 'masque-ch2', author: 'Masque, Ivy G.', title: 'GEC110 Chapter 2: Mindanao, Sulu and Palawan and its People (lecture slides)', year: 2026, publisher: 'History Department, MSU–General Santos' },
   { id: 'caballero', author: 'Caballero, Juvanni (ed.)', title: 'A History of Filipino Muslims and Lumads of MinSuPala: A Teaching and Learning Guide', year: 2014, publisher: 'MSU System, Iligan City' },
+  { id: 'silva', author: 'Silva, Rad D. [pen name of Rudy B. Rodil]', title: 'Two Hills of the Same Land: Truth Behind the Mindanao Problem (2nd rev. ed.)', year: '1979 (2011 reprint)', publisher: 'Mindanao-Sulu Critical Studies & Research Group' },
   { id: 'rodil-qa', author: 'Rodil, Rudy B.', title: 'A Story of Mindanao and Sulu in Question and Answer', year: 2003, publisher: 'MINCODE, Davao City' },
   { id: 'philatlas', author: 'PhilAtlas', title: 'Mindanao — regions and provinces', year: 2026, publisher: 'PhilAtlas', url: 'https://www.philatlas.com/mindanao.html' },
   { id: 'psgc', author: 'Philippine Statistics Authority', title: 'Philippine Standard Geographic Code (PSGC) — current regional assignment of provinces (incl. Sulu under Region IX after 2024)', year: 2025, publisher: 'PSA', url: 'https://psa.gov.ph/classification/psgc' },

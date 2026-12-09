@@ -43,7 +43,7 @@ export const soccsksargen: Region = {
     },
     {
       text: 'In 1939, the National Land Settlement Administration under General Paulino Santos landed the first organized settler groups from Luzon and the Visayas at Dadiangas and in the Koronadal Valley. The town was renamed General Santos in 1954 and became a city in 1968.',
-      cite: ['abinales'],
+      cite: ['abinales', 'silva'],
     },
     {
       text: 'Rapid settlement, plantations and later mining claims shrank Lumad lands, while General Santos grew into the center of the country’s tuna industry.',

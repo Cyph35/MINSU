@@ -35,7 +35,7 @@ export const triPeople: PeopleSection[] = [
     title: 'Migrant-Settlers',
     subtitle: 'Builders of new towns',
     paragraphs: [
-      { text: 'From the American period, and especially through the Commonwealth’s land settlement programs from 1939 and post-war homesteading, families from the Visayas and Luzon moved to Mindanao and Palawan looking for land and opportunity.', cite: ['abinales'] },
+      { text: 'From the American period, and especially through the Commonwealth’s land settlement programs from 1939 and post-war homesteading, families from the Visayas and Luzon moved to Mindanao and Palawan looking for land and opportunity.', cite: ['abinales', 'silva'] },
       { text: 'Settlers and their descendants now form the majority in much of Mindanao and have built its cities and farms. Recognizing both their contributions and the dispossession that settlement caused for Moro and Lumad communities is central to a shared future.', cite: ['abinales', 'tjrc'] },
     ],
     groups: ['Cebuano', 'Hiligaynon (Ilonggo)', 'Boholano', 'Ilocano', 'Tagalog', 'Waray', 'Chavacano-speaking Zamboangueños'],
