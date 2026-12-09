@@ -8,6 +8,7 @@ export const NAV = [
   { href: '/', label: 'Interactive Map' },
   { href: '/tri-people', label: 'The Tri-People' },
   { href: '/maps', label: 'Maps & Data' },
+  { href: '/lessons/land-and-resettlement', label: 'Lesson' },
   { href: '/peace-initiatives', label: 'Peace Initiatives' },
   { href: '/about', label: 'About & AI Disclosure' },
 ] as const;
