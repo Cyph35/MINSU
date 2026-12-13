@@ -4,13 +4,13 @@ import { gallery } from './helpers';
 const media = gallery(
   'soccsksargen',
   [
-    'Lake Sebu, homeland of the T’boli',
+    'Lake Sebu, homeland of the Tboli',
     'The “Dreamweaver” at the T’nalak Festival',
     'Mangroves on Sarangani Bay',
-    'T’boli dance performance',
+    'Tboli dance performance',
   ],
-  'Audio: T’boli hegelung (two-stringed lute)',
-  'Video: a B’laan weaver on mabal tabih ikat',
+  'Audio: Tboli hegelung (two-stringed lute)',
+  'Video: a Blaan weaver on mabal tabih ikat',
 );
 
 export const soccsksargen: Region = {
@@ -20,10 +20,10 @@ export const soccsksargen: Region = {
   svgId: 'soccsksargen',
   provinces: 'South Cotabato (incl. General Santos City), Sultan Kudarat and Sarangani',
   summary:
-    'The Koronadal and Allah valleys and the shores of Sarangani Bay are the homeland of the T’boli and B’laan. They are shared with Maguindanaon and Sangil communities and with the settler towns of one of the 20th century’s largest planned migrations.',
+    'The Koronadal and Allah valleys and the shores of Sarangani Bay are the homeland of the Tboli and Blaan. They are shared with Maguindanaon and Sangil communities and with the settler towns of one of the 20th century’s largest planned migrations.',
   triPeople: {
     moro: ['Maguindanaon', 'Kalagan', 'Sangil', 'Iranun'],
-    lumad: ['T’boli', 'B’laan', 'Tagakaulo', 'Teduray (Sultan Kudarat)', 'Dulangan Manobo', 'Manobo'],
+    lumad: ['Tboli', 'Blaan', 'Tagakaulo', 'Teduray (Sultan Kudarat)', 'Dulangan Manobo', 'Manobo'],
     settler: ['Hiligaynon (Ilonggo)', 'Cebuano', 'Ilocano', 'Tagalog'],
   },
   population: {
@@ -32,13 +32,13 @@ export const soccsksargen: Region = {
     year: 2020,
     cite: ['psa2020'],
   },
-  languages: ['Hiligaynon', 'Cebuano', 'T’boli', 'B’laan', 'Maguindanaon', 'Filipino'],
+  languages: ['Hiligaynon', 'Cebuano', 'Tboli', 'Blaan', 'Maguindanaon', 'Filipino'],
   culturalMarker:
-    'Land of the T’boli dreamweavers and B’laan beadwork. General Santos, the Tuna Capital, grew from a 1939 settlement led by Gen. Paulino Santos.',
+    'Land of the Tboli dreamweavers and Blaan beadwork. General Santos, the Tuna Capital, grew from a 1939 settlement led by Gen. Paulino Santos.',
   heroImage: media[0],
   history: [
     {
-      text: 'The B’laan, T’boli, Tagakaulo and Manobo lived in the Koronadal and Allah valleys and along the Sarangani coast, while Maguindanaon and Sangil communities held parts of the coast and lakes. The site of today’s General Santos was known as Dadiangas.',
+      text: 'The Blaan, Tboli, Tagakaulo and Manobo lived in the Koronadal and Allah valleys and along the Sarangani coast, while Maguindanaon and Sangil communities held parts of the coast and lakes. The site of today’s General Santos was known as Dadiangas.',
       cite: ['rodil'],
     },
     {
@@ -50,21 +50,21 @@ export const soccsksargen: Region = {
       cite: ['rodil', 'abinales'],
     },
     {
-      text: 'Archaeology shows long Lumad-area settlement here: limestone burial urns on the Kulaman Plateau (then Cotabato) date to about 1,450 years ago, and burial jars from Pinol, Maitum, Sarangani to about 2,020 years ago. The finds cannot say which people made them, but the sites are known settlements of the Manobo, Teduray, T’boli and B’laan today.',
+      text: 'Archaeology shows long Lumad-area settlement here: limestone burial urns on the Kulaman Plateau (then Cotabato) date to about 1,450 years ago, and burial jars from Pinol, Maitum, Sarangani to about 2,020 years ago. The finds cannot say which people made them, but the sites are known settlements of the Manobo, Teduray, Tboli and Blaan today.',
       cite: ['nmp-lumad'],
     },
     {
-      text: 'In 1972 Proclamation 995 set aside 19,247 hectares of South Cotabato rainforest, home of the Manobo Blit and the “Tasaday,” under PANAMIN. PANAMIN also created the T’boli municipality and a T’boli Reservation. Whether the Tasaday were an isolated Stone Age group is still disputed; most researchers on both sides now regard them as a genuine ethnolinguistic group but not Stone Age.',
+      text: 'In 1972 Proclamation 995 set aside 19,247 hectares of South Cotabato rainforest, home of the Manobo Blit and the “Tasaday,” under PANAMIN. PANAMIN also created the Tboli municipality and a Tboli Reservation. Whether the Tasaday were an isolated Stone Age group is still disputed; most researchers on both sides now regard them as a genuine ethnolinguistic group but not Stone Age.',
       cite: ['nmp-lumad'],
     },
   ],
   heritage: [
     {
-      text: 'T’nalak is abaca ikat cloth woven by T’boli women from designs said to come to them in dreams; Lang Dulay of Lake Sebu received the Gawad sa Manlilikha ng Bayan in 1998. B’laan ikat weaver Yabing Masalon Dulo of Polomolok was honored in 2016.',
+      text: 'T’nalak is abaca ikat cloth woven by Tboli women from designs said to come to them in dreams; Lang Dulay of Lake Sebu received the Gawad sa Manlilikha ng Bayan in 1998. Blaan ikat weaver Yabing Masalon Dulo of Polomolok was honored in 2016.',
       cite: ['ncca-gamaba'],
     },
     {
-      text: 'T’boli and B’laan customary justice is led by datus and elders. Agreements are sealed through the exchange of gifts and shared meals, and South Cotabato’s T’nalak Festival celebrates the province’s Tri-People identity every July.',
+      text: 'Tboli and Blaan customary justice is led by datus and elders. Agreements are sealed through the exchange of gifts and shared meals, and South Cotabato’s T’nalak Festival celebrates the province’s Tri-People identity every July.',
       cite: ['ncip'],
     },
     {
@@ -74,8 +74,8 @@ export const soccsksargen: Region = {
   ],
   youthPeace: [
     { title: 'Start Tri-People student organizations', body: 'Campuses such as MSU–General Santos can host organizations where Moro, Lumad and settler students co-lead projects rather than only attend events.' },
-    { title: 'Practice ethical cultural tourism', body: 'At Lake Sebu and in B’laan villages, buy directly from weavers, ask before photographing, and follow community guidelines.' },
-    { title: 'Stand up for fair work at sea', body: 'Support fair labor and safety for tuna-industry workers, many of whom are Sama, B’laan and migrant fishers.' },
+    { title: 'Practice ethical cultural tourism', body: 'At Lake Sebu and in Blaan villages, buy directly from weavers, ask before photographing, and follow community guidelines.' },
+    { title: 'Stand up for fair work at sea', body: 'Support fair labor and safety for tuna-industry workers, many of whom are Sama, Blaan and migrant fishers.' },
     { title: 'Celebrate Mindanao Week of Peace', body: 'Every last week of November, organize joint Muslim–Christian–Lumad service projects, not just ceremonies.' },
   ],
   media,

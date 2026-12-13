@@ -28,7 +28,7 @@ export const triPeople: PeopleSection[] = [
       { text: 'Lumad peoples maintain their own governance (datu and council of elders), customary justice and spiritual relationship with land. The Indigenous Peoples’ Rights Act of 1997 recognizes their ancestral domains and their right to free, prior and informed consent.', cite: ['ra8371', 'ncip'] },
       { text: 'Historian B. R. Rodil describes how Indigenous communities were “minoritized” — turned into minorities in their own homelands — through colonial land laws, settlement programs and resource extraction.', cite: ['rodil'] },
     ],
-    groups: ['Teduray', 'Lambangian', 'Dulangan Manobo', 'Subanen', 'Higaonon', 'Talaandig', 'Bukidnon', 'Matigsalug', 'Manobo', 'Bagobo', 'Mandaya', 'Mansaka', 'Ata', 'B’laan', 'T’boli', 'Tagakaulo', 'Pala’wan', 'Tagbanwa', 'Batak'],
+    groups: ['Teduray', 'Lambangian', 'Dulangan Manobo', 'Subanen', 'Higaonon', 'Talaandig', 'Bukidnon', 'Matigsalug', 'Manobo', 'Bagobo', 'Mandaya', 'Mansaka', 'Ata', 'Blaan', 'Tboli', 'Tagakaulo', 'Pala’wan', 'Tagbanwa', 'Batak'],
   },
   {
     id: 'settler',

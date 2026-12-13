@@ -22,7 +22,7 @@ const PILLARS: Pillar[] = [
   },
   {
     id: 'lumad', title: 'Indigenous Peoples (Lumad)', color: 'text-lumad', bar: 'bg-lumad',
-    body: 'Dozens of non-Islamized peoples — Teduray, Subanen, Manobo, B’laan, T’boli, Higaonon, Pala’wan, Tagbanwa and many more — with their own lands, laws and spiritual traditions.',
+    body: 'Dozens of non-Islamized peoples — Teduray, Subanen, Manobo, Blaan, Tboli, Higaonon, Pala’wan, Tagbanwa and many more — with their own lands, laws and spiritual traditions.',
     photos: [['soccsksargen', 6], ['northern-mindanao', 7], ['davao', 7]],
   },
   {

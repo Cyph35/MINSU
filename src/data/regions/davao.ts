@@ -23,7 +23,7 @@ export const davao: Region = {
     'Around the Davao Gulf and the slopes of Mount Apo, Lumad peoples, Muslim Kalagan and Maguindanaon, and a large settler majority have built Mindanao’s biggest urban region. It was shaped by plantations, migration and a strong Indigenous presence.',
   triPeople: {
     moro: ['Kalagan', 'Maguindanaon', 'Tausug', 'Meranaw', 'Iranun', 'Sama'],
-    lumad: ['Bagobo-Tagabawa', 'Bagobo-Klata', 'Obo Manobo', 'Ata', 'Matigsalug', 'Mandaya', 'Mansaka', 'Dibabawon', 'Tagakaulo', 'B’laan'],
+    lumad: ['Bagobo-Tagabawa', 'Bagobo-Klata', 'Obo Manobo', 'Ata', 'Matigsalug', 'Mandaya', 'Mansaka', 'Dibabawon', 'Tagakaulo', 'Blaan'],
     settler: ['Cebuano (majority)', 'Hiligaynon (Ilonggo)', 'Ilocano', 'Japanese-Filipino descendants'],
   },
   population: {

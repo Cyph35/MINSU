@@ -109,3 +109,20 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Home intro: welcome screen (components/Intro.tsx). */
+.intro-rise { animation: intro-rise .9s cubic-bezier(.2, .7, .3, 1) both; }
+.intro-drift { animation: intro-drift 14s ease-in-out infinite alternate; filter: sepia(.15) saturate(1.05); }
+.intro-glow { background: radial-gradient(ellipse at 50% 0%, rgb(217 168 90 / .18), transparent 60%), radial-gradient(ellipse at 100% 100%, rgb(184 97 76 / .12), transparent 50%); }
+.intro-strip { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.intro-strip img { filter: sepia(.2) saturate(1.05) brightness(.9); }
+.intro-track { animation: intro-marquee 60s linear infinite; }
+.intro-track-rev { animation-direction: reverse; }
+.intro-cta { box-shadow: 0 0 0 0 rgb(217 168 90 / .5); animation: intro-pulse 2.2s ease-in-out infinite; }
+.intro-leave { animation: intro-leave .5s ease forwards; }
+@keyframes intro-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes intro-drift { from { transform: scale(1.05); } to { transform: scale(1.15) translateY(-2%); } }
+@keyframes intro-marquee { to { transform: translateX(-50%); } }
+@keyframes intro-pulse { 50% { box-shadow: 0 0 0 12px rgb(217 168 90 / 0); } }
+@keyframes intro-leave { to { opacity: 0; transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .intro { display: none; } }

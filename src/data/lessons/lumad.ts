@@ -11,11 +11,11 @@ export const LUMAD_LESSON = {
       '“Lumad” is a Visayan word meaning “born from the earth.” It refers to the indigenous, non-Moro, non-Muslim groups of Mindanao. The plural is Lumadnon.',
       'The collective term was chosen at a political assembly of indigenous organizations in Cotabato on June 26, 1986. Fifteen ethnolinguistic groups took part.',
       'It was first used in law in Republic Act 6734, the ARMM Organic Act of 1989.',
-      'Most groups still use their own names (Manobo, T’boli, B’laan, Subanen and others). Roughly 19 major groups are identified; authors count 20 to 40 groups and sub-groups.',
+      'Most groups still use their own names (Manobo, Tboli, Blaan, Subanen and others). Roughly 19 major groups are identified; authors count 20 to 40 groups and sub-groups.',
       'In the 2010 census the Lumad were about 3.38% of the Philippine population, and about 14.38% of the population of Mindanao and the Sulu Archipelago.'] },
     { kind: 'points', title: 'Languages and livelihood', cite: ['nmp-lumad'], points: [
       'Most Lumad languages belong to the Greater Central Philippines group, in three sub-groups: Central Philippines (Mamanwa and the Mansakan languages), Manobo, and Subanen.',
-      'The T’boli, Teduray, Bagobo (Giangan) and B’laan languages belong to the Bilic group.',
+      'The Tboli, Teduray, Bagobo (Giangan) and Blaan languages belong to the Bilic group.',
       'The Maguindanao, Maranao and Iranun languages of the Moro groups are also in the Greater Central Philippines group, so Lumad and Moro languages share features.',
       'Most Lumad groups speak Visayan (Binisaya) as a second language. During the American period, Bisayan speakers were 45% of Mindanao’s population.',
       'Traditionally most Lumad are kaingin (swidden) farmers who also hunt, fish, gather and trade forest products.'] },
@@ -44,9 +44,9 @@ export const LUMAD_LESSON = {
     { kind: 'points', title: 'The Tasaday case', cite: ['nmp-lumad'], points: [
       'In 1971 PANAMIN’s Manuel Elizalde Jr. and anthropologist Robert Fox reported a small group of cave-dwelling hunter-gatherers on Mt. Tasaday, South Cotabato. Twenty-six people were counted.',
       'In 1972 Proclamation 995 protected 19,247 hectares as a forest reserve under PANAMIN, and in 1976 P.D. 1017 declared a Tasaday-Manobo Reserve. Martial Law was declared on September 21, 1972.',
-      'After 1986 critics charged that the “cavemen” were local T’boli and Manobo made to pose, to raise donations and publicity. Defenders rejected this. In 1988 President Aquino said the Tasaday were a genuine and separate group.',
+      'After 1986 critics charged that the “cavemen” were local Tboli and Manobo made to pose, to raise donations and publicity. Defenders rejected this. In 1988 President Aquino said the Tasaday were a genuine and separate group.',
       'Most speakers on both sides now agree the Tasaday are not Stone Age people but probably a genuine ethnolinguistic group. The NMP calls the issue unsettled, since both sides rely on limited 1970s data.',
-      'One critical reading holds that PANAMIN used “enforced primitivism” to gain control of T’boli land. This is an argument made by researchers, not a settled finding.'] },
+      'One critical reading holds that PANAMIN used “enforced primitivism” to gain control of Tboli land. This is an argument made by researchers, not a settled finding.'] },
     { kind: 'points', title: 'Lumad today', cite: ['nmp-lumad'], points: [
       'The IPRA provides the legal basis for ancestral domain claims, applied through the NCIP. Claims in Mindanao are hard to win because the land is economically valuable to others. Critics regard the NCIP as compromised.',
       'The monograph reports continuing pressure from agribusiness, logging, tree plantations and large mining operations, including at Lake Leonard (Compostela Valley) and Mt. Canatuan (Zamboanga del Norte).',
