@@ -82,8 +82,8 @@ export const groups: SupportGroup[] = [
     note: 'Read through the pages and gave editing suggestions.',
   },
   {
-    label: 'Language & Demo Duo',
-    names: ['Veryl Miles Lumbab Diamora', 'Isaiah Hiron Buhisan Englatiera'],
+    label: 'Language & Demo Trio',
+    names: ['Veryl Miles Lumbab Diamora', 'Isaiah Hiron Buhisan Englatiera', 'Abdul Muhaymin Mantawel'],
     parts: [DEMO],
     note: 'Advised on Cebuano terms and helped prepare the walkthrough.',
   },
